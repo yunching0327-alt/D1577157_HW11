@@ -7,12 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1zYpv9t9eJbT_hbav_PMXBTIznV7olSgL
 """
 
-student_id = input("請輸入完整學號：").strip().upper()
-tail = student_id[-3:]
-S = int(tail)
-print("學號：", student_id)
-print("學號末三碼：", tail, "資料參數 S：", S)
-
 # 作業編號：HW11
 # 姓名：林昀青
 # 學號：D1577157
