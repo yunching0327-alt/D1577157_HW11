@@ -7,12 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1Nr6ViDxi2r7Qoz5TcPwTSuKjiECUG7pl
 """
 
-# 正式繳交輸入自己的完整學號；試跑可輸入虛構學號 T0123456。
-student_id = input("請輸入完整學號：").strip().upper()
-tail = student_id[-3:]
-S = int(tail)
-print("學號：", student_id)
-print("學號末三碼：", tail, "資料參數 S：", S)
 
 # 作業編號：HW11
 # 姓名：林昀青
